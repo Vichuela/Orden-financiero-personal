@@ -1,2 +1,2 @@
 # Orden-financiero-personal
-Determina los distintos tipos de gastos y cruces entre distintos tipos de cuentas de banco y según su categoría.
+vista móvil para ingresar gastos, distinguir banco (Falabella / Banco Estado), tipo (Operacional / Propio) y si es individual o compartido al 50%, para calcular cuánto transferir entre cuentas.
