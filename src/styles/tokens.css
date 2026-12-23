@@ -1,0 +1,56 @@
+:root {
+  /* Superficies */
+  --bg-canvas: #f6f5f0;
+  --bg-desktop: #ebe8e0;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f1efe9;
+  --bg-ink: #14202b;
+
+  /* Texto */
+  --text-primary: #14202b;
+  --text-secondary: #536271;
+  --text-muted: #768492;
+  --text-inverse: #ffffff;
+
+  /* Bordes */
+  --border-subtle: #e6e3da;
+  --border-strong: #d4cfc3;
+
+  /* Identidad bancaria y semántica */
+  --be-color: #c05600;
+  --be-color-strong: #9c4400;
+  --be-bg: #fff3e5;
+  --be-bar: #df7b22;
+
+  --fal-color: #136f47;
+  --fal-color-strong: #0d5435;
+  --fal-bg: #e9f7f0;
+  --fal-bar: #1f925f;
+
+  --shared-color: #146385;
+  --shared-bg: #ebf6fa;
+
+  --danger-color: #b42318;
+  --danger-bg: #fef3f2;
+
+  --success-color: #136f47;
+  --success-bg: #e9f7f0;
+
+  /* Sombras sutiles */
+  --shadow-card: 0 1px 2px rgba(20, 32, 43, 0.04), 0 6px 18px rgba(20, 32, 43, 0.04);
+  --shadow-hero: 0 10px 28px rgba(20, 32, 43, 0.14);
+  --shadow-nav: 0 -4px 20px rgba(20, 32, 43, 0.06);
+  --shadow-sheet: 0 -10px 40px rgba(20, 32, 43, 0.18);
+
+  /* Radios y espaciado */
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  --nav-height: 68px;
+  --app-max-width: 480px;
+}

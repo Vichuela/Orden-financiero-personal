@@ -1,0 +1,11 @@
+{
+  "name": "orden-financiero-personal",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "PWA móvil sin dependencias para registrar gastos entre Banco Estado (Operacional) y Falabella (Propia) y calcular transferencias mensuales.",
+  "scripts": {
+    "dev": "python3 -m http.server 5173 --bind 127.0.0.1",
+    "test": "node --test tests/*.test.js"
+  }
+}
